@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<WebUIModel csempeMod="MENU" id="NAV_F12" info="Sorszámtartomány elszámolása" mainDocumentId="NAV_F12" major="1" minor="5" mukodesiMod="NORMAL" name="NAV_F12" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_F12" webOnell="false">
+<WebUIModel csempeMod="MENU" id="NAV_F12" info="Sorszámtartomány elszámolása" mainDocumentId="NAV_F12" major="1" minor="7" mukodesiMod="NORMAL" name="NAV_F12" templateType="single" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_F12" webOnell="false">
     <Form id="NAV_F12" name="NAV_F12" webDefaultLength="4" webInfo="Sorszámtartományok elszámolása" webName="NAV_F12">
         <Assistants>
             <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
@@ -1712,245 +1712,317 @@
             </TileMenus>
         </Menu>
         <Message id="1" msgLevel="fatalerror">
-            <CalcId>101000</CalcId>
-            <CalcId>101001</CalcId>
-            <CalcId>101002</CalcId>
-            <CalcId>101003</CalcId>
-            <CalcId>101004</CalcId>
-            <CalcId>101005</CalcId>
-            <CalcId>101006</CalcId>
-            <CalcId>101007</CalcId>
-            <CalcId>101008</CalcId>
-            <CalcId>101009</CalcId>
-            <CalcId>101010</CalcId>
-            <CalcId>101011</CalcId>
-            <CalcId>101012</CalcId>
-            <CalcId>101013</CalcId>
-            <CalcId>101014</CalcId>
-            <CalcId>101015</CalcId>
-            <CalcId>101016</CalcId>
-            <CalcId>101017</CalcId>
-            <CalcId>101018</CalcId>
-            <CalcId>101019</CalcId>
-            <CalcId>101020</CalcId>
-            <CalcId>101021</CalcId>
-            <CalcId>101022</CalcId>
-            <CalcId>101023</CalcId>
-            <CalcId>101024</CalcId>
-            <CalcId>101025</CalcId>
-            <CalcId>101026</CalcId>
-            <CalcId>101027</CalcId>
-            <CalcId>101028</CalcId>
-            <CalcId>101029</CalcId>
-            <CalcId>101030</CalcId>
-            <CalcId>101031</CalcId>
-            <CalcId>101032</CalcId>
-            <Msg>Az okmány típus"b" rovat nem került kitöltésre, vagy a Sztornózott okmányok sorszámtartománya rovatban hiányzik a kezdő, illetve a záró sorszám.   (Hibakód=&lt;M063&gt;)</Msg>
-        </Message>
-        <Message id="2" msgLevel="fatalerror">
-            <CalcId>101033</CalcId>
-            <Msg>[Nyomtatvány] Hibás időszak! (Hibakód=&lt;170/&gt;)</Msg>
-        </Message>
-        <Message id="3" msgLevel="fatalerror">
-            <CalcId>101034</CalcId>
-            <Msg>[Nyomtatvány] Az okmány felhasználás tényéről nyilatkozni kell! (Hibakód=&lt;159/&gt;)</Msg>
-        </Message>
-        <Message id="4" msgLevel="fatalerror">
-            <CalcId>101035</CalcId>
-            <Msg>A Hivatkozott ügyszám rovat nem került kitöltésre, de a Hiánypótlás vagy a Javítás rovat  jelölésre került.   (Hibakód=&lt;M005&gt;)</Msg>
-        </Message>
-        <Message id="5" msgLevel="fatalerror">
-            <CalcId>101036</CalcId>
-            <Msg>A Hivatkozott ügyszám rovat kitöltésre került, de a Hiánypótlás vagy a Javítás rovat nem került jelölésre.    (Hibakód=&lt;M004&gt;)</Msg>
-        </Message>
-        <Message id="6" msgLevel="fatalerror">
-            <CalcId>101037</CalcId>
-            <CalcId>101038</CalcId>
-            <CalcId>101039</CalcId>
-            <CalcId>101040</CalcId>
-            <CalcId>101041</CalcId>
-            <CalcId>101042</CalcId>
-            <CalcId>101043</CalcId>
-            <CalcId>101044</CalcId>
-            <CalcId>101045</CalcId>
-            <CalcId>101046</CalcId>
-            <CalcId>101047</CalcId>
-            <CalcId>101048</CalcId>
-            <CalcId>101049</CalcId>
-            <CalcId>101050</CalcId>
-            <CalcId>101051</CalcId>
-            <CalcId>101052</CalcId>
-            <CalcId>101053</CalcId>
-            <CalcId>101054</CalcId>
-            <CalcId>101055</CalcId>
-            <CalcId>101056</CalcId>
-            <CalcId>101057</CalcId>
-            <CalcId>101058</CalcId>
-            <CalcId>101059</CalcId>
-            <CalcId>101060</CalcId>
-            <CalcId>101061</CalcId>
-            <CalcId>101062</CalcId>
-            <CalcId>101063</CalcId>
-            <CalcId>101064</CalcId>
-            <CalcId>101065</CalcId>
-            <CalcId>101066</CalcId>
-            <CalcId>101067</CalcId>
-            <CalcId>101068</CalcId>
-            <CalcId>101069</CalcId>
-            <Msg>A telephely, koncesszori fémkereskedelmi telephely engedély rovatban feltüntett engedélyének  első nyolc karaktere nem egyezik az  Engedélyszám rovatban feltüntetett egedéllyel.  (Hibakód=&lt;M041&gt;)</Msg>
-        </Message>
-        <Message id="7" msgLevel="fatalerror">
-            <CalcId>101070</CalcId>
-            <CalcId>101071</CalcId>
-            <CalcId>101072</CalcId>
-            <CalcId>101073</CalcId>
-            <CalcId>101074</CalcId>
-            <CalcId>101075</CalcId>
-            <CalcId>101076</CalcId>
-            <CalcId>101077</CalcId>
-            <CalcId>101078</CalcId>
-            <CalcId>101079</CalcId>
-            <CalcId>101080</CalcId>
-            <CalcId>101081</CalcId>
-            <CalcId>101082</CalcId>
-            <CalcId>101083</CalcId>
-            <CalcId>101084</CalcId>
-            <CalcId>101085</CalcId>
-            <CalcId>101086</CalcId>
-            <CalcId>101087</CalcId>
-            <CalcId>101088</CalcId>
-            <CalcId>101089</CalcId>
-            <CalcId>101090</CalcId>
-            <CalcId>101091</CalcId>
-            <CalcId>101092</CalcId>
-            <CalcId>101093</CalcId>
-            <CalcId>101094</CalcId>
-            <CalcId>101095</CalcId>
-            <CalcId>101096</CalcId>
-            <CalcId>101097</CalcId>
-            <CalcId>101098</CalcId>
-            <CalcId>101099</CalcId>
-            <CalcId>101100</CalcId>
-            <CalcId>101101</CalcId>
-            <CalcId>101102</CalcId>
-            <Msg>A telephely, koncesszori fémkereskedelmi telephely engedély rovatban feltüntett engedélyének  első nyolc karaktere nem egyezik az  Engedélyszám rovatban feltüntetett egedéllyel.  (Hibakód=&lt;M061&gt;)</Msg>
-        </Message>
-        <Message id="8" msgLevel="fatalerror">
-            <CalcId>101103</CalcId>
-            <Msg>Az Elszámolási időszak rovat nem került kitöltésre.  (Hibakód=&lt;M030&gt;)</Msg>
-        </Message>
-        <Message id="9" msgLevel="fatalerror">
-            <CalcId>101104</CalcId>
-            <Msg>A Hiánypótlás és a Javítás rovat is jelölésre került! Csak az egyik rovat jelölhető! (Hibakód=&lt;M022&gt;)</Msg>
-        </Message>
-        <Message id="10" msgLevel="error">
-            <CalcId>101105</CalcId>
-            <Msg>[Nyomtatvány] Az okmány felhasználás ténye nem lehet egyszerre igaz és hamis! (Hibakód=&lt;11/&gt;)</Msg>
-        </Message>
-        <Message id="11" msgLevel="error">
-            <CalcId>101106</CalcId>
+            <CalcId>100001</CalcId>
             <CalcId>100002</CalcId>
             <CalcId>100003</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100011</CalcId>
+            <CalcId>100012</CalcId>
+            <CalcId>100013</CalcId>
+            <CalcId>100014</CalcId>
+            <CalcId>100015</CalcId>
+            <CalcId>100016</CalcId>
+            <CalcId>100017</CalcId>
+            <CalcId>100018</CalcId>
+            <CalcId>100019</CalcId>
+            <CalcId>100020</CalcId>
+            <CalcId>100021</CalcId>
+            <CalcId>100022</CalcId>
+            <CalcId>100023</CalcId>
+            <CalcId>100024</CalcId>
+            <CalcId>100025</CalcId>
+            <CalcId>100026</CalcId>
+            <CalcId>100027</CalcId>
+            <CalcId>100028</CalcId>
+            <CalcId>100029</CalcId>
+            <CalcId>100030</CalcId>
+            <CalcId>100031</CalcId>
+            <CalcId>100032</CalcId>
+            <CalcId>100033</CalcId>
+            <Msg>Az okmány típus"b" rovat nem került kitöltésre, vagy a Felhasznált okmányok sorszámtartománya rovatban hiányzik a kezdő, illetve a záró sorszám.  (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>100034</CalcId>
+            <CalcId>100035</CalcId>
+            <CalcId>100036</CalcId>
+            <CalcId>100037</CalcId>
+            <CalcId>100038</CalcId>
+            <CalcId>100039</CalcId>
+            <CalcId>100040</CalcId>
+            <CalcId>100041</CalcId>
+            <CalcId>100042</CalcId>
+            <CalcId>100043</CalcId>
+            <CalcId>100044</CalcId>
+            <CalcId>100045</CalcId>
+            <CalcId>100046</CalcId>
+            <CalcId>100047</CalcId>
+            <CalcId>100048</CalcId>
+            <CalcId>100049</CalcId>
+            <CalcId>100050</CalcId>
+            <CalcId>100051</CalcId>
+            <CalcId>100052</CalcId>
+            <CalcId>100053</CalcId>
+            <CalcId>100054</CalcId>
+            <CalcId>100055</CalcId>
+            <CalcId>100056</CalcId>
+            <CalcId>100057</CalcId>
+            <CalcId>100058</CalcId>
+            <CalcId>100059</CalcId>
+            <CalcId>100060</CalcId>
+            <CalcId>100061</CalcId>
+            <CalcId>100062</CalcId>
+            <CalcId>100063</CalcId>
+            <CalcId>100064</CalcId>
+            <CalcId>100065</CalcId>
+            <CalcId>100066</CalcId>
+            <Msg>Az okmány típus"b" rovat nem került kitöltésre, vagy a Sztornózott okmányok sorszámtartománya rovatban hiányzik a kezdő, illetve a záró sorszám.   (Hibakód=&lt;M063&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>170</CalcId>
+            <Msg>[Nyomtatvány] Hibás időszak! (Hibakód=&lt;170/&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>159</CalcId>
+            <Msg>[Nyomtatvány] Az okmány felhasználás tényéről nyilatkozni kell! (Hibakód=&lt;159/&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>179</CalcId>
+            <Msg>A Hivatkozott ügyszám rovat nem került kitöltésre, de a Hiánypótlás vagy a Javítás rovat  jelölésre került.   (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>180</CalcId>
+            <Msg>A Hivatkozott ügyszám rovat kitöltésre került, de a Hiánypótlás vagy a Javítás rovat nem került jelölésre.    (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="fatalerror">
+            <CalcId>100067</CalcId>
+            <CalcId>100068</CalcId>
+            <CalcId>100069</CalcId>
+            <CalcId>100070</CalcId>
+            <CalcId>100071</CalcId>
+            <CalcId>100072</CalcId>
+            <CalcId>100073</CalcId>
+            <CalcId>100074</CalcId>
+            <CalcId>100075</CalcId>
+            <CalcId>100076</CalcId>
+            <CalcId>100077</CalcId>
+            <CalcId>100078</CalcId>
+            <CalcId>100079</CalcId>
+            <CalcId>100080</CalcId>
+            <CalcId>100081</CalcId>
+            <CalcId>100082</CalcId>
+            <CalcId>100083</CalcId>
+            <CalcId>100084</CalcId>
+            <CalcId>100085</CalcId>
+            <CalcId>100086</CalcId>
+            <CalcId>100087</CalcId>
+            <CalcId>100088</CalcId>
+            <CalcId>100089</CalcId>
+            <CalcId>100090</CalcId>
+            <CalcId>100091</CalcId>
+            <CalcId>100092</CalcId>
+            <CalcId>100093</CalcId>
+            <CalcId>100094</CalcId>
+            <CalcId>100095</CalcId>
+            <CalcId>100096</CalcId>
+            <CalcId>100097</CalcId>
+            <CalcId>100098</CalcId>
+            <CalcId>100099</CalcId>
+            <Msg>A telephely, koncesszori fémkereskedelmi telephely engedély rovatban feltüntett engedélyének  első nyolc karaktere nem egyezik az  Engedélyszám rovatban feltüntetett egedéllyel.  (Hibakód=&lt;M041&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>100100</CalcId>
+            <CalcId>100101</CalcId>
+            <CalcId>100102</CalcId>
+            <CalcId>100103</CalcId>
+            <CalcId>100104</CalcId>
+            <CalcId>100105</CalcId>
+            <CalcId>100106</CalcId>
+            <CalcId>100107</CalcId>
+            <CalcId>100108</CalcId>
+            <CalcId>100109</CalcId>
+            <CalcId>100110</CalcId>
+            <CalcId>100111</CalcId>
+            <CalcId>100112</CalcId>
+            <CalcId>100113</CalcId>
+            <CalcId>100114</CalcId>
+            <CalcId>100115</CalcId>
+            <CalcId>100116</CalcId>
+            <CalcId>100117</CalcId>
+            <CalcId>100118</CalcId>
+            <CalcId>100119</CalcId>
+            <CalcId>100120</CalcId>
+            <CalcId>100121</CalcId>
+            <CalcId>100122</CalcId>
+            <CalcId>100123</CalcId>
+            <CalcId>100124</CalcId>
+            <CalcId>100125</CalcId>
+            <CalcId>100126</CalcId>
+            <CalcId>100127</CalcId>
+            <CalcId>100128</CalcId>
+            <CalcId>100129</CalcId>
+            <CalcId>100130</CalcId>
+            <CalcId>100131</CalcId>
+            <CalcId>100132</CalcId>
+            <Msg>A telephely, koncesszori fémkereskedelmi telephely engedély rovatban feltüntett engedélyének  első nyolc karaktere nem egyezik az  Engedélyszám rovatban feltüntetett egedéllyel.  (Hibakód=&lt;M061&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>100133</CalcId>
+            <CalcId>100134</CalcId>
+            <CalcId>100135</CalcId>
+            <CalcId>100136</CalcId>
+            <CalcId>100137</CalcId>
+            <CalcId>100138</CalcId>
+            <CalcId>100139</CalcId>
+            <CalcId>100140</CalcId>
+            <CalcId>100141</CalcId>
+            <CalcId>100142</CalcId>
+            <CalcId>100143</CalcId>
+            <CalcId>100144</CalcId>
+            <CalcId>100145</CalcId>
+            <CalcId>100146</CalcId>
+            <CalcId>100147</CalcId>
+            <CalcId>100148</CalcId>
+            <CalcId>100149</CalcId>
+            <CalcId>100150</CalcId>
+            <CalcId>100151</CalcId>
+            <CalcId>100152</CalcId>
+            <CalcId>100153</CalcId>
+            <CalcId>100154</CalcId>
+            <CalcId>100155</CalcId>
+            <CalcId>100156</CalcId>
+            <CalcId>100157</CalcId>
+            <CalcId>100158</CalcId>
+            <CalcId>100159</CalcId>
+            <CalcId>100160</CalcId>
+            <CalcId>100161</CalcId>
+            <CalcId>100162</CalcId>
+            <CalcId>100163</CalcId>
+            <CalcId>100164</CalcId>
+            <CalcId>100165</CalcId>
+            <Msg>A Nem volt okmányfelhasználás rovat jelölve van, de a  C) Pótlapon a felhasznált okmányok sorszámtartománya vagy a D) Pótlapon a Sztornózott okmányok sorszámtartománya kitöltésre került.  (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>203</CalcId>
+            <Msg>Az Elszámolási időszak rovat nem került kitöltésre.  (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>204</CalcId>
+            <Msg>A Hiánypótlás és a Javítás rovat is jelölésre került! Csak az egyik rovat jelölhető! (Hibakód=&lt;M022&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>11</CalcId>
+            <Msg>[Nyomtatvány] Az okmány felhasználás ténye nem lehet egyszerre igaz és hamis! (Hibakód=&lt;11/&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>100166</CalcId>
+            <CalcId>100167</CalcId>
+            <CalcId>100168</CalcId>
             <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
         </Message>
-        <Message id="12" msgLevel="warning">
+        <Message id="14" msgLevel="warning">
             <CalcId>191</CalcId>
             <CalcId>190</CalcId>
             <Msg>(Hibakód=&lt;m006&gt;)</Msg>
         </Message>
-        <Message id="13" msgLevel="fatalerror">
+        <Message id="15" msgLevel="fatalerror">
             <CalcId>183</CalcId>
             <Msg>A  bejelentő neve mezőt kötelező kitölteni!  (Hibakód=&lt;M008&gt;)</Msg>
         </Message>
-        <Message id="14" msgLevel="fatalerror">
+        <Message id="16" msgLevel="fatalerror">
             <CalcId>87</CalcId>
             <Msg>Az engedélyszám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M007&gt;)</Msg>
         </Message>
-        <Message id="15" msgLevel="fatalerror">
+        <Message id="17" msgLevel="fatalerror">
             <CalcId>182</CalcId>
             <Msg>A mező kitöltése kötelező! (Hibakód=&lt;182/&gt;)</Msg>
         </Message>
-        <Message id="16" msgLevel="fatalerror">
+        <Message id="18" msgLevel="fatalerror">
             <CalcId>200</CalcId>
             <Msg>Az engedélyszám  hibás!  (Hibakód=&lt;M006&gt;)</Msg>
         </Message>
-        <Message id="17" msgLevel="fatalerror">
+        <Message id="19" msgLevel="fatalerror">
             <CalcId>6</CalcId>
             <Msg>A székhely címnél az rányítószám mező minden karakterét kötelező kitölteni!  (Hibakód=&lt;M010&gt;)</Msg>
         </Message>
-        <Message id="18" msgLevel="fatalerror">
+        <Message id="20" msgLevel="fatalerror">
             <CalcId>184</CalcId>
             <Msg>A székhely címnél az rányítószám mezőt kötelező kitölteni!   (Hibakód=&lt;M009&gt;)</Msg>
         </Message>
-        <Message id="19" msgLevel="fatalerror">
+        <Message id="21" msgLevel="fatalerror">
             <CalcId>185</CalcId>
             <Msg>A székhely címnél a város/község mezőt kötelező kitölteni!   (Hibakód=&lt;M011&gt;)</Msg>
         </Message>
-        <Message id="20" msgLevel="fatalerror">
+        <Message id="22" msgLevel="fatalerror">
             <CalcId>186</CalcId>
             <Msg>A székhely címnél a közterület neve mezőt kötelező kitölteni!    (Hibakód=&lt;M012&gt;)</Msg>
         </Message>
-        <Message id="21" msgLevel="fatalerror">
+        <Message id="23" msgLevel="fatalerror">
             <CalcId>187</CalcId>
             <Msg>A székhely címnél a házszám mezőt kötelező kitölteni!   (Hibakód=&lt;M014&gt;)</Msg>
         </Message>
-        <Message id="22" msgLevel="fatalerror">
+        <Message id="24" msgLevel="fatalerror">
             <CalcId>12</CalcId>
             <Msg>Az adószám CDV hibás!  (Hibakód=&lt;M001&gt;)</Msg>
         </Message>
-        <Message id="23" msgLevel="fatalerror">
+        <Message id="25" msgLevel="fatalerror">
             <CalcId>181</CalcId>
             <Msg>A mező kitöltése kötelező! (Hibakód=&lt;181/&gt;)</Msg>
         </Message>
-        <Message id="24" msgLevel="fatalerror">
+        <Message id="26" msgLevel="fatalerror">
             <CalcId>195</CalcId>
             <Msg>Az adószám nem került teljes hosszban kitöltésre!  (Hibakód=&lt;M002&gt;)</Msg>
         </Message>
-        <Message id="25" msgLevel="fatalerror">
+        <Message id="27" msgLevel="fatalerror">
             <CalcId>199</CalcId>
             <Msg>A telefonszám érvénytelen.   (Hibakód=&lt;M017&gt;)</Msg>
         </Message>
-        <Message id="26" msgLevel="fatalerror">
+        <Message id="28" msgLevel="fatalerror">
             <CalcId>196</CalcId>
             <Msg>A hivatkozott ügyszám hibás.  (Hibakód=&lt;M003&gt;)</Msg>
         </Message>
-        <Message id="27" msgLevel="fatalerror">
+        <Message id="29" msgLevel="fatalerror">
             <CalcId>192</CalcId>
             <Msg>A Volt okmányfelhasználás rovat jelölve van, de a  C) Pótlapon a felhasznált okmányok sorszámtartománya vagy a D) Pótlapon a Sztornózott okmányok sorszámtartománya nem került kitöltésre.  (Hibakód=&lt;M020&gt;)</Msg>
         </Message>
-        <Message id="28" msgLevel="error">
+        <Message id="30" msgLevel="error">
             <CalcId>88</CalcId>
             <Msg>Hibás dátum! (Hibakód=&lt;88/&gt;)</Msg>
         </Message>
-        <Message id="29" msgLevel="error">
+        <Message id="31" msgLevel="error">
             <CalcId>89</CalcId>
             <Msg>A Felhasználási időszak csak egy éven belül lehet! (Hibakód=&lt;89/&gt;)</Msg>
         </Message>
-        <Message id="30" msgLevel="error">
+        <Message id="32" msgLevel="error">
             <CalcId>172</CalcId>
             <Msg>Hibás időszak! (Hibakód=&lt;172/&gt;)</Msg>
         </Message>
-        <Message id="31" msgLevel="fatalerror">
+        <Message id="33" msgLevel="fatalerror">
             <CalcId>91</CalcId>
             <Msg>Az Elszámolási időszak rovatban feltüntett  időszak vége legfeljebb tárgyév december 31-ig terjedhet.  (Hibakód=&lt;M032&gt;)</Msg>
         </Message>
-        <Message id="32" msgLevel="error">
+        <Message id="34" msgLevel="error">
             <CalcId>90</CalcId>
             <Msg>Hibás dátum! (Hibakód=&lt;90/&gt;)</Msg>
         </Message>
-        <Message id="33" msgLevel="error">
+        <Message id="35" msgLevel="error">
             <CalcId>173</CalcId>
             <Msg>Hibás időszak! (Hibakód=&lt;173/&gt;)</Msg>
         </Message>
-        <Message id="34" msgLevel="fatalerror">
+        <Message id="36" msgLevel="fatalerror">
             <CalcId>193</CalcId>
             <Msg>A mező kitöltése kötelező. (Hibakód=&lt;193/&gt;)</Msg>
         </Message>
-        <Message id="35" msgLevel="error">
+        <Message id="37" msgLevel="error">
             <CalcId>92</CalcId>
             <Msg>Hibás bejelentő azonosító! (Hibakód=&lt;92/&gt;)</Msg>
         </Message>
-        <Message id="36" msgLevel="fatalerror">
+        <Message id="38" msgLevel="fatalerror">
             <CalcId>160</CalcId>
             <CalcId>160</CalcId>
             <CalcId>160</CalcId>
@@ -1986,7 +2058,7 @@
             <CalcId>160</CalcId>
             <Msg>A telephely, koncesszori fémkereskedelmi telephely engedélyének száma  nem került teljes hosszban kitöltésre.  (Hibakód=&lt;M042&gt;)</Msg>
         </Message>
-        <Message id="37" msgLevel="fatalerror">
+        <Message id="39" msgLevel="fatalerror">
             <CalcId>161</CalcId>
             <CalcId>161</CalcId>
             <CalcId>161</CalcId>
@@ -2022,7 +2094,7 @@
             <CalcId>161</CalcId>
             <Msg>A Felhasznált okmányok sorszámtartománya rovatban a kezdő sorszám nem 12 karakterből áll.  (Hibakód=&lt;M045&gt;)</Msg>
         </Message>
-        <Message id="38" msgLevel="fatalerror">
+        <Message id="40" msgLevel="fatalerror">
             <CalcId>162</CalcId>
             <CalcId>162</CalcId>
             <CalcId>162</CalcId>
@@ -2058,7 +2130,7 @@
             <CalcId>162</CalcId>
             <Msg>A Felhasznált okmányok sorszámtartománya rovatban a záró sorszám nem 12 karakterből áll.  (Hibakód=&lt;M047&gt;)</Msg>
         </Message>
-        <Message id="39" msgLevel="fatalerror">
+        <Message id="41" msgLevel="fatalerror">
             <CalcId>163</CalcId>
             <CalcId>163</CalcId>
             <CalcId>163</CalcId>
@@ -2094,7 +2166,7 @@
             <CalcId>163</CalcId>
             <Msg>A telephely, koncesszori fémkereskedelmi telephely engedélyének száma  nem került teljes hosszban kitöltésre.  (Hibakód=&lt;M062&gt;)</Msg>
         </Message>
-        <Message id="40" msgLevel="fatalerror">
+        <Message id="42" msgLevel="fatalerror">
             <CalcId>164</CalcId>
             <CalcId>164</CalcId>
             <CalcId>164</CalcId>
@@ -2130,7 +2202,7 @@
             <CalcId>164</CalcId>
             <Msg>A Sztornózott okmányok sorszámtartománya rovatban a kezdő sorszám nem 12 karakterből áll.  (Hibakód=&lt;M065&gt;)</Msg>
         </Message>
-        <Message id="41" msgLevel="fatalerror">
+        <Message id="43" msgLevel="fatalerror">
             <CalcId>165</CalcId>
             <CalcId>165</CalcId>
             <CalcId>165</CalcId>
@@ -2166,13 +2238,13 @@
             <CalcId>165</CalcId>
             <Msg>A Sztornózott okmányok sorszámtartománya rovatban a záró sorszám nem 12 karakterből áll.  (Hibakód=&lt;M067&gt;)</Msg>
         </Message>
-        <Message id="42" msgLevel="error">
-            <CalcId>100004</CalcId>
-            <CalcId>100008</CalcId>
-            <CalcId>100005</CalcId>
-            <CalcId>100006</CalcId>
-            <CalcId>100009</CalcId>
-            <CalcId>100007</CalcId>
+        <Message id="44" msgLevel="error">
+            <CalcId>100169</CalcId>
+            <CalcId>100173</CalcId>
+            <CalcId>100170</CalcId>
+            <CalcId>100171</CalcId>
+            <CalcId>100174</CalcId>
+            <CalcId>100172</CalcId>
             <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
         </Message>
         <SearchFieldGroupId>120008</SearchFieldGroupId>
